@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {dressMovoi} from './santa-hat.js';
 const [assets,pictures]=window.Archive;
 const read=(txt,Type=Float32Array)=>new Type(Uint8Array.from(atob(txt),c=>c.charCodeAt(0)).buffer);
 const maps={},models={};
@@ -60,6 +61,7 @@ export class Actor extends T.Group {
       this.add(mesh);
     }
     this.material=mat;
+    if(key==='movoi')dressMovoi(this);
     this.animate(Object.keys(clips)[0],0);
   }
   animate(clip,t,once=false){

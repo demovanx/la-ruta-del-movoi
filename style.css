@@ -15,7 +15,7 @@ svg{width:1.2em;height:1.2em;flex:none}
 #world{isolation:isolate}
 #game{display:block;outline:0}
 #cover{background:#172029}
-.landscape{background:linear-gradient(#17102142,transparent 23% 65%,#0f080766),url(assets/portada-navidad.png) 60% center/cover no-repeat}
+.landscape{background:linear-gradient(#17102142,transparent 23% 65%,#0f080766),url(assets/portada-gorro.png) 60% center/cover no-repeat}
 #snowfall{pointer-events:none}
 #snowfall i{position:absolute;top:-6px;left:var(--x);height:var(--s);width:var(--s);opacity:var(--a);background:#fff;border-radius:50%;box-shadow:0 0 3px #daefffbb;animation:snow var(--t) var(--d) infinite linear both}
 @keyframes snow{
@@ -117,7 +117,7 @@ dialog .sheet{background:linear-gradient(115deg,#13151a,#101013);box-shadow:0 0 
   .circle{width:37px}
   #crest{width:126px}
 }
-#cover:before{content:"";position:absolute;inset:-24px;background:url(assets/portada-navidad.png) 65% center/cover no-repeat;filter:blur(18px) brightness(.55)}
+#cover:before{content:"";position:absolute;inset:-24px;background:url(assets/portada-gorro.png) 65% center/cover no-repeat;filter:blur(18px) brightness(.55)}
 @media(min-width:636px), (orientation:landscape){
   .landscape{
     --scene: min(118vw, max(54dvh, (100dvh - 215px)*1.17));
