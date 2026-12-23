@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="55" height="55" viewBox="0 0 55 55">
+  <path id="k" d="M2 47V2h45M8 43V8h35M8 32h14V22h10V8M15 25V15h10" fill="none" stroke="#21181b" stroke-width="4"/>
+  <use href="#k" style="stroke:#eddd9e" />
+  <path d="M2 47V2h45M8 43V8h35M8 32h14V22h10V8M15 25V15h10" fill="none" stroke="#e2cd91" stroke-width="1.8"/>
+</svg>

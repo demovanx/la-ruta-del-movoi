@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#081c20">
+  <title>La ruta del Movoi · Silkroad Latino</title>
+  <link rel="preload" href="assets/portada-navidad.png" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-screen="home">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff6bc"/><stop offset=".46" stop-color="#ffc24c"/><stop offset="1" stop-color="#b65e0a"/></linearGradient>
+    <symbol id="speaker" viewBox="0 0 24 24"><path fill="currentColor" d="M2 8h4l6-5v18l-6-5H2z"/><path d="M15 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="mute" viewBox="0 0 24 24"><path fill="currentColor" d="M2 8h4l6-5v18l-6-5H2z"/><path d="m16 9 6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6" d="M5 3 21 12 5 21z"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M3.3 10a9 9 0 1 1 1.9 8M3.3 3v7h6.8" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M2 4q6-1.6 10 1.8Q16 2.4 22 4v15q-5-1.5-10 1.4Q7 17.5 2 19zM12 6v14M5 8q2-.4 4 1m-4 3q2-.4 4 1m6-4q2-1.4 4-1m-4 5q2-1.4 4-1" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="trophy" viewBox="0 0 32 32"><path d="M10 7H2q0 9 9 10M22 7h8q0 9-9 10" fill="none" stroke="url(#gold)" stroke-width="2.6"/><path d="M7 4h18c0 10-2 14-8 16v3q0 3 6 3v2H9v-2q6 0 6-3v-3C9 18 7 14 7 4Z" fill="url(#gold)" stroke="#ffe8a4" stroke-width=".65"/><path d="m16 6 1.4 3 3.4.4-2.5 2.2.8 3.4-3.1-1.8-3.1 1.8.8-3.4-2.5-2.2 3.4-.4z" fill="#a75013"/></symbol>
+    <symbol id="coin" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14" fill="#ad560f" stroke="#ffea89"/><circle cx="16" cy="15" r="13" fill="url(#gold)"/><circle cx="16" cy="15" r="10" fill="none" stroke="#94460b" stroke-width="1.2"/><circle cx="16" cy="15" r="9" fill="none" stroke="#ffeb95"/><path d="M16 8 22 15 16 22 10 15Z" fill="#a74e0b" stroke="#fff5a1" stroke-width="1.4"/><path d="M16 11 19 15 16 19 13 15Z" fill="#ffcc4a"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2q5 3 9 3 0 12-9 17Q3 17 3 5q4 0 9-3z" fill="#133b41" stroke="#81fff6" stroke-width="1.6"/><path fill="#81fff6" d="M12 6 16 11 12 17 8 11Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M4 14 12 5 20 14M12 6v14" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><path d="M5 12 18 5M5 12l13 7" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="12" r="3.5"/><circle cx="18" cy="5" r="3.5"/><circle cx="18" cy="19" r="3.5"/></g></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-6-6 6 6 6-6M3 14v6h18v-6" stroke="currentColor" fill="none" stroke-width="2.5"/></symbol>
+  </defs></svg>
+  <main id="world">
+    <canvas id="game" aria-label="La ruta del Movoi" tabindex="-1"></canvas>
+    <div id="cover">
+      <div class="landscape"></div>
+      <div id="snowfall" aria-hidden="true"></div>
+      <section id="mainMenu" class="wood">
+        <h1 class="plaque">La ruta del Movoi</h1>
+        <div class="intro">
+          <p>Esquiva a los caballos, camellos y tigres. Cruza los ríos por las pasarelas y recoge oro para activar tu escudo.</p>
+          <button class="action gold" id="start"><span>Jugar</span></button>
+        </div>
+        <footer>
+          <div class="stats"><span>Récord <b id="best">0</b></span><span>Oro <b id="goldTotal">0</b></span></div>
+          <button id="instructions">Cómo jugar</button><button id="ranking">Ver clasificación</button>
+        </footer>
+      </section>
+    </div>
+    <section id="hud" hidden>
+      <div class="scores"><div class="steps"><strong id="score">0</strong><span id="unit">pasos</span></div>
+      <div class="rewards"><svg><use href="#coin"/></svg><b id="coins">0</b><span class="meter"><i></i><i></i><i></i><i></i><i></i></span><svg class="shield"><use href="#shield"/></svg></div></div>
+      <div id="message" role="status"></div>
+      <div id="prompt"><span class="keyboard">Usa las flechas o WASD para moverte</span><span class="touch">Desliza para moverte</span></div>
+      <div id="pad" class="touch">
+        <button aria-label="Avanzar" data-key="ArrowUp"><svg><use href="#up"/></svg></button>
+        <button aria-label="Izquierda" data-key="ArrowLeft"><svg><use href="#up"/></svg></button>
+        <button aria-label="Retroceder" data-key="ArrowDown"><svg><use href="#up"/></svg></button>
+        <button aria-label="Derecha" data-key="ArrowRight"><svg><use href="#up"/></svg></button>
+      </div>
+    </section>
+    <div id="border" aria-hidden="true"></div>
+    <div id="crest"><img alt="Silkroad Latino"><img class="hat" alt=""></div>
+    <div id="toolbar">
+      <button class="circle" id="sound" aria-label="Silenciar" title="Silenciar"><svg><use href="#speaker"/></svg></button>
+      <button class="circle" id="pauser" aria-label="Pausa" title="Pausa (Esc)" hidden><svg><use href="#pause"/></svg></button>
+      <button class="circle" id="fullscreen" aria-label="Pantalla completa" title="Pantalla completa"><svg><use href="#expand"/></svg></button>
+      <button class="circle" id="exit" aria-label="Salir del juego" title="Salir del juego"><svg><use href="#close"/></svg></button>
+    </div>
+    <dialog id="panel" class="wood" aria-labelledby="heading">
+      <h2 class="plaque" id="heading"></h2>
+      <div id="content"></div>
+      <div class="actions">
+        <button class="action gold" id="primary"><span></span></button>
+        <div id="sharing" hidden>
+          <button class="action" id="shareButton"><span><svg><use href="#share"/></svg>Compartir</span></button>
+          <button class="action" id="downloadButton"><span><svg><use href="#download"/></svg>Guardar imagen</span></button>
+        </div>
+        <button class="action" id="secondary"><span></span></button>
+      </div>
+      <button id="closePanel">Volver al menú</button>
+    </dialog>
+    <audio id="music" loop preload="auto" src="assets/jangan.ogg"></audio>
+    <audio id="fall" preload="auto" src="assets/movoi.wav"></audio>
+  </main>
+  <script src="assets/models.js"></script>
+  <script src="assets/game.js"></script>
+</body>
+</html>
+

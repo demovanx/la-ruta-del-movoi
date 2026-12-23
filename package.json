@@ -1,0 +1,14 @@
+{
+  "name": "la-ruta-del-movoi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --loader:.png=dataurl --loader:.svg=dataurl --outfile=assets/game.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.167.1"
+  }
+}
